@@ -1,0 +1,15 @@
+name: MClansX
+version: '1.0-SNAPSHOT'
+main: com.github.javanti.mClansX.MClansX
+api-version: '1.21'
+depend: [Vault]
+softdepend: [mAssistant, PlaceholderAPI]
+commands:
+  clan:
+    aliases: [c]
+  cc:
+    description: "idk"
+permissions:
+  mClans.admin:
+    default: op
+    description: "Доступ к возможности перезагрузки конфига."
